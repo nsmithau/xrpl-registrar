@@ -21,8 +21,8 @@ importers:
         specifier: ^8.22.0
         version: 8.22.0
       xrpl:
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.4.0
+        version: 5.4.0
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -560,8 +560,8 @@ packages:
   big.js@7.0.1:
     resolution: {integrity: sha512-iFgV784tD8kq4ccF1xtNMZnXeZzVuXWWM+ERFzKQjv+A5G9HC8CY3DuV45vgzFFcW+u2tIvmF95+AzWgs6BjCg==}
 
-  bignumber.js@10.0.2:
-    resolution: {integrity: sha512-E8Wp9O06QA6lneJ4aRUXKYf/1GIomqUEmUMwtIOMtDxf1U52ffJY+y7JBk/8wRafA8qOIqLnXQGqonYXZdBnFQ==}
+  bignumber.js@11.1.5:
+    resolution: {integrity: sha512-6WmzCNtUnfKpbozq+hOgWaZMMzORmYBwF1xZScyoIX3QRYWeKTtxxwDOW5tIz7C9BdjkIYHGTcelCLkXg0mndw==}
 
   brace-expansion@5.0.9:
     resolution: {integrity: sha512-ScQ4IuvIEF1TMlP7Zt+vjJ//9zlPb2SDcxWxM3bk8s6t6GGdJ7KO1dCcTidOPJKePW30LE/2cT7wCyPho9/Wxg==}
@@ -959,8 +959,8 @@ packages:
     resolution: {integrity: sha512-JQHLKuVJV8lv9Qobmn4aUM2Dpv9WRRLKnNWfM8tN02fAbUtG8mUPsu9q9UYX8P76G4qzytEc5ZKMp/3JggNYmw==}
     engines: {node: '>= 18'}
 
-  ripple-binary-codec@2.11.0:
-    resolution: {integrity: sha512-qad61CYAqIi8H7DuPnuDpj40wrXY8wYrc1YbuDcA9G/NZG0Uu8unHNbTC6Itz8SlOSL0P/nF/8HTFW/1caVlTg==}
+  ripple-binary-codec@2.11.1:
+    resolution: {integrity: sha512-FCzke90n2YnIqGdOm8eM4De6EyfGQ3YBvXFr3f/UlGVc8ljdBfBLYtNXHIQopeqTKB0fpCrgztTIlsc7dlIRkA==}
     engines: {node: '>= 18'}
 
   ripple-keypairs@3.1.0:
@@ -1155,8 +1155,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  xrpl@5.3.0:
-    resolution: {integrity: sha512-sdyi7qqJ13U+nMllHgxJTWbQm/Tk8uzhBmeTKwhI9WxkHuekPfbvJ3BDopXO2vMfsty7lBja0ACSHEUKLz3F/w==}
+  xrpl@5.4.0:
+    resolution: {integrity: sha512-cQdyNosWRVIqlmiv04qBCjRGEpjNg/KSr7VD9ND9JsfzEB1jWUEfuliNXgoYKnbm8Vcj97UeHELZ4VT2OQWmNQ==}
     engines: {node: '>=20.19.0'}
 
   xtend@4.0.2:
@@ -1564,7 +1564,7 @@ snapshots:
 
   big.js@7.0.1: {}
 
-  bignumber.js@10.0.2: {}
+  bignumber.js@11.1.5: {}
 
   brace-expansion@5.0.9:
     dependencies:
@@ -1942,10 +1942,10 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  ripple-binary-codec@2.11.0:
+  ripple-binary-codec@2.11.1:
     dependencies:
       '@xrplf/isomorphic': 1.0.2
-      bignumber.js: 10.0.2
+      bignumber.js: 11.1.5
       ripple-address-codec: 5.0.1
     transitivePeerDependencies:
       - bufferutil
@@ -2086,18 +2086,18 @@ snapshots:
 
   ws@8.22.0: {}
 
-  xrpl@5.3.0:
+  xrpl@5.4.0:
     dependencies:
       '@scure/bip32': 2.3.0
       '@scure/bip39': 2.3.0
       '@xrplf/isomorphic': 1.0.2
       '@xrplf/mpt-crypto': 0.1.1
       '@xrplf/secret-numbers': 3.0.0
-      bignumber.js: 10.0.2
+      bignumber.js: 11.1.5
       eventemitter3: 5.0.4
       fast-json-stable-stringify: 2.1.0
       ripple-address-codec: 5.0.1
-      ripple-binary-codec: 2.11.0
+      ripple-binary-codec: 2.11.1
       ripple-keypairs: 3.1.0
     transitivePeerDependencies:
       - bufferutil
